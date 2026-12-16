@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / Claude Code local settings
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
+
+# Secrets & env
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*
+
+# Logs / temp / test output
+*.log
+*.tmp
+tmp/
+temp/
+*.png
+!assets/**/*.png
+
+# Exports & personal documents
+*.zip
+*.pdf
+*.docx
+*.xlsx
+
+# Browser profiles from headless testing
+prof-*/
